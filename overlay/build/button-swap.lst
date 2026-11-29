@@ -1,0 +1,1117 @@
+0000000000000000 a __start__
+0000000000000000 T _start
+0000000000000000 b _TLS_MODULE_BASE_
+0000000000000000 0000000000000004 b g_fsPriority
+00000000000000e0 T __nx_exit
+00000000000000f0 T __nx_mod0
+0000000000000130 0000000000000034 W __gnu_cxx::__throw_concurrence_lock_error()
+0000000000000164 0000000000000034 W __gnu_cxx::__throw_concurrence_unlock_error()
+0000000000000198 0000000000000034 W __gnu_cxx::__throw_concurrence_broadcast_error()
+00000000000001cc 0000000000000034 T std::__throw_bad_alloc()
+0000000000000200 0000000000000034 T std::__throw_bad_array_new_length()
+0000000000000234 0000000000000050 T std::__throw_logic_error(char const*)
+0000000000000284 0000000000000050 T std::__throw_length_error(char const*)
+00000000000002d4 0000000000000050 T std::__throw_out_of_range(char const*)
+0000000000000324 000000000000000c T std::__throw_out_of_range_fmt(char const*, ...)
+0000000000000330 0000000000000034 T std::__throw_bad_function_call()
+0000000000000364 0000000000000180 W std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::_M_replace_cold(char*, unsigned long, char const*, unsigned long, unsigned long)
+00000000000004e4 00000000000000d8 T std::__throw_system_error(int)
+00000000000005bc 0000000000000010 T std::terminate()
+00000000000005cc 0000000000000010 T std::unexpected()
+00000000000005dc 0000000000000044 T __cxa_call_terminate
+0000000000000620 0000000000000014 t _GLOBAL__sub_D_eh_alloc.cc
+0000000000000640 0000000000000034 t _GLOBAL__sub_D_eh_globals.cc
+0000000000000680 0000000000000034 T exit
+00000000000006c0 0000000000000018 T main
+00000000000006e0 000000000000020c t _GLOBAL__sub_I_eh_alloc.cc
+0000000000000900 0000000000000038 t _GLOBAL__sub_I_eh_globals.cc
+0000000000000940 t __do_global_dtors_aux
+00000000000009a0 t frame_dummy
+00000000000009d0 00000000000000d4 t stbtt__isfont(unsigned char*)
+0000000000000ab0 0000000000000098 t stbtt__find_table(unsigned char*, unsigned int, char const*)
+0000000000000b50 00000000000000a0 t stbtt_GetFontOffsetForIndex_internal(unsigned char*, int)
+0000000000000bf0 00000000000000dc t stbtt__close_shape(stbtt_vertex*, int, int, int, int, int, int, int, int, int)
+0000000000000cd0 00000000000000a4 t stbtt__track_vertex(stbtt__csctx*, int, int)
+0000000000000d80 00000000000000c4 t stbtt__csctx_rccurve_to(stbtt__csctx*, float, float, float, float, float, float)
+0000000000000e50 00000000000001c4 t stbtt__sort_edges_quicksort(stbtt__edge*, int)
+0000000000001020 0000000000000008 W tsl::elm::Element::requestFocus(tsl::elm::Element*, tsl::FocusDirection)
+0000000000001030 0000000000000008 W tsl::elm::Element::handleInput(unsigned long, unsigned long, HidTouchState const&, HidAnalogStickState, HidAnalogStickState)
+0000000000001040 0000000000000008 W tsl::elm::Element::onTouch(tsl::elm::TouchEvent, int, int, int, int, int, int)
+0000000000001050 000000000000000c W tsl::elm::Element::setFocused(bool)
+0000000000001060 000000000000001c W tsl::elm::OverlayFrame::requestFocus(tsl::elm::Element*, tsl::FocusDirection)
+0000000000001080 00000000000000d4 W tsl::elm::List::getIndexInList(tsl::elm::Element*)
+0000000000001160 00000000000000a8 W tsl::elm::List::updateScrollOffset()
+0000000000001210 000000000000000c W tsl::elm::ListItem::layout(unsigned short, unsigned short, unsigned short, unsigned short)
+0000000000001220 0000000000000018 W tsl::elm::ListItem::setFocused(bool)
+0000000000001240 0000000000000004 W tsl::elm::ListItem::requestFocus(tsl::elm::Element*, tsl::FocusDirection)
+0000000000001250 0000000000000008 W tsl::elm::CategoryHeader::onClick(unsigned long)
+0000000000001260 0000000000000008 W tsl::elm::CategoryHeader::requestFocus(tsl::elm::Element*, tsl::FocusDirection)
+0000000000001270 0000000000000004 W tsl::elm::TrackBar::drawFocusBackground(tsl::gfx::Renderer*)
+0000000000001280 000000000000001c W tsl::elm::StepTrackBar::getProgress()
+00000000000012a0 0000000000000004 W tsl::Gui::update()
+00000000000012b0 0000000000000008 W tsl::Gui::handleInput(unsigned long, unsigned long, HidTouchState const&, HidAnalogStickState, HidAnalogStickState)
+00000000000012c0 0000000000000004 W tsl::Overlay::initServices()
+00000000000012d0 0000000000000004 W tsl::Overlay::exitServices()
+00000000000012e0 0000000000000004 W tsl::Overlay::onShow()
+00000000000012f0 0000000000000004 W tsl::Overlay::onHide()
+0000000000001300 0000000000000008 W std::_Function_handler<bool (unsigned long), tsl::elm::Element::m_clickListener::{lambda(unsigned long)#1}>::_M_invoke(std::_Any_data const&, unsigned long&&)
+0000000000001310 0000000000000034 W std::_Function_handler<bool (unsigned long), tsl::elm::Element::m_clickListener::{lambda(unsigned long)#1}>::_M_manager(std::_Any_data&, std::_Any_data const&, std::_Manager_operation)
+0000000000001350 00000000000000d8 t stbtt__GetGlyfOffset(stbtt_fontinfo const*, int)
+0000000000001430 0000000000000170 t stbtt__tesselate_cubic(stbtt__point*, int*, float, float, float, float, float, float, float, float, float, int)
+00000000000015a0 0000000000000004 t (anonymous namespace)::OverlayMain::initServices()
+00000000000015b0 0000000000000004 t (anonymous namespace)::OverlayMain::exitServices()
+00000000000015c0 0000000000000024 W tsl::elm::List::getItemAtIndex(unsigned int)
+00000000000015f0 0000000000000050 t (anonymous namespace)::OverlayMain::loadInitialGui()
+0000000000001640 000000000000007c t __tcf_ZZN3tsl3gfx8Renderer3getEvE8renderer
+00000000000016c0 000000000000004c W tsl::elm::ListItem::onClick(unsigned long)
+0000000000001710 0000000000000028 t stbtt__buf_seek(stbtt__buf*, int) [clone .part.0]
+0000000000001740 0000000000000234 t stbtt__handle_clipped_edge(float*, int, stbtt__active_edge*, float, float, float, float) [clone .part.0] [clone .isra.0]
+0000000000001980 000000000000003c t std::_Function_handler<bool (unsigned long), (anonymous namespace)::GuiMain::createUI()::{lambda(unsigned long)#2}>::_M_manager(std::_Any_data&, std::_Any_data const&, std::_Manager_operation)
+00000000000019c0 00000000000000c4 t decltype ((__char_traits_cmp_cat<std::char_traits<char> >)(0)) std::operator<=><char, std::char_traits<char>, std::allocator<char> >(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&) [clone .isra.0]
+0000000000001a90 000000000000010c t tsl::hlp::viAddToLayerStack(ViLayer*, ViLayerStack) [clone .isra.0]
+0000000000001ba0 000000000000007c t tsl::hlp::hidsysEnableAppletToGetInput(bool, unsigned long) [clone .isra.0]
+0000000000001c20 000000000000008c t tsl::hlp::requestForeground(bool)
+0000000000001cb0 0000000000000170 t stbtt__tesselate_curve(stbtt__point*, int*, float, float, float, float, float, float, float, int) [clone .isra.0]
+0000000000001e20 000000000000018c t (anonymous namespace)::listAllPads(unsigned int*)
+0000000000001fb0 0000000000000030 W tsl::elm::Element::onClick(unsigned long)
+0000000000001fe0 000000000000006c t __tcf_ZZN3tsl3gfx8Renderer10drawStringEPKcbiifNS_5ColorElE12s_glyphCache
+0000000000002050 0000000000000184 W tsl::elm::StepTrackBar::handleInput(unsigned long, unsigned long, HidTouchState const&, HidAnalogStickState, HidAnalogStickState)
+00000000000021e0 0000000000000078 t (anonymous namespace)::OverlayMain::~OverlayMain()
+0000000000002260 000000000000012c W tsl::elm::List::removeIndex(unsigned long)
+0000000000002390 00000000000000fc W tsl::elm::List::removeItem(tsl::elm::Element*)
+0000000000002490 0000000000000054 W tsl::elm::OverlayFrame::onTouch(tsl::elm::TouchEvent, int, int, int, int, int, int)
+00000000000024f0 00000000000001b4 W tsl::elm::List::onTouch(tsl::elm::TouchEvent, int, int, int, int, int, int)
+00000000000026b0 0000000000000168 W tsl::elm::CategoryHeader::layout(unsigned short, unsigned short, unsigned short, unsigned short)
+0000000000002820 0000000000000070 t (anonymous namespace)::OverlayMain::~OverlayMain()
+0000000000002820 0000000000000070 t (anonymous namespace)::OverlayMain::~OverlayMain()
+0000000000002890 00000000000000ac W tsl::elm::TrackBar::handleInput(unsigned long, unsigned long, HidTouchState const&, HidAnalogStickState, HidAnalogStickState)
+0000000000002940 0000000000000070 W tsl::elm::Element::setClickListener(std::function<bool (unsigned long)>)
+00000000000029b0 0000000000000084 t stbtt__csctx_rline_to(stbtt__csctx*, float, float)
+0000000000002a40 000000000000008c t stbtt__csctx_close_shape(stbtt__csctx*)
+0000000000002ad0 0000000000000090 t stbtt__csctx_rmove_to(stbtt__csctx*, float, float)
+0000000000002b60 00000000000000d0 W tsl::elm::List::~List()
+0000000000002b60 00000000000000d0 W tsl::elm::List::~List()
+0000000000002c30 00000000000000c8 W tsl::elm::List::~List()
+0000000000002d00 00000000000000b0 t (anonymous namespace)::GuiMain::~GuiMain()
+0000000000002d00 00000000000000b0 t (anonymous namespace)::GuiMain::~GuiMain()
+0000000000002db0 00000000000000a8 t (anonymous namespace)::GuiMain::~GuiMain()
+0000000000002e60 0000000000000108 W tsl::elm::List::layout(unsigned short, unsigned short, unsigned short, unsigned short)
+0000000000002f70 0000000000000090 W tsl::elm::CategoryHeader::~CategoryHeader()
+0000000000002f70 0000000000000090 W tsl::elm::CategoryHeader::~CategoryHeader()
+0000000000003000 000000000000028c W tsl::elm::Element::drawClickAnimation(tsl::gfx::Renderer*)
+0000000000003290 0000000000000064 W tsl::elm::CategoryHeader::~CategoryHeader()
+0000000000003300 00000000000001e0 W tsl::elm::ListItem::onTouch(tsl::elm::TouchEvent, int, int, int, int, int, int)
+00000000000034e0 000000000000007c t std::_Rb_tree<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::pair<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > >, std::_Select1st<std::pair<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > >, std::less<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > >, std::allocator<std::pair<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > >::_M_erase(std::_Rb_tree_node<std::pair<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > >*) [clone .isra.0]
+0000000000003560 00000000000000a4 W tsl::elm::OverlayFrame::~OverlayFrame()
+0000000000003560 00000000000000a4 W tsl::elm::OverlayFrame::~OverlayFrame()
+0000000000003610 00000000000000a0 W tsl::elm::OverlayFrame::~OverlayFrame()
+00000000000036b0 00000000000000bc W tsl::elm::ListItem::~ListItem()
+00000000000036b0 00000000000000bc W tsl::elm::ListItem::~ListItem()
+0000000000003770 00000000000000b8 W tsl::elm::ListItem::~ListItem()
+0000000000003830 00000000000000c8 t std::_Rb_tree<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::pair<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const, std::map<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::less<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > >, std::allocator<std::pair<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > > >, std::_Select1st<std::pair<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const, std::map<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::less<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > >, std::allocator<std::pair<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > > > >, std::less<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > >, std::allocator<std::pair<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const, std::map<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::less<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > >, std::allocator<std::pair<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > > > > >::_M_erase(std::_Rb_tree_node<std::pair<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const, std::map<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::less<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > >, std::allocator<std::pair<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > > > >*) [clone .isra.0]
+0000000000003900 000000000000016c t stbtt__cff_index_get(stbtt__buf, int)
+0000000000003a70 00000000000001a0 t stbtt__cff_get_index(stbtt__buf*)
+0000000000003c10 000000000000007c W tsl::elm::OverlayFrame::layout(unsigned short, unsigned short, unsigned short, unsigned short)
+0000000000003c90 00000000000000e4 W tsl::elm::List::setFocusedIndex(unsigned int)
+0000000000003d80 000000000000063c t tsl::hlp::split(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, char)
+00000000000043c0 0000000000000144 t stbtt__cff_int(stbtt__buf*)
+0000000000004510 0000000000000184 t stbtt__dict_get_ints(stbtt__buf*, int, int, unsigned int*)
+00000000000046a0 00000000000000d8 t stbtt__get_subrs(stbtt__buf, stbtt__buf)
+0000000000004780 00000000000003ec t stbtt_InitFont_internal(stbtt_fontinfo*, unsigned char*, int)
+0000000000004b70 0000000000000b00 t stbtt__rasterize_sorted_edges(stbtt__bitmap*, stbtt__edge*, int, int, int, int, void*) [clone .constprop.0] [clone .isra.0]
+0000000000005670 00000000000002e4 W tsl::elm::ToggleListItem::setState(bool)
+0000000000005960 000000000000035c t std::_Function_handler<bool (unsigned long), (anonymous namespace)::GuiMain::createUI()::{lambda(unsigned long)#1}>::_M_invoke(std::_Any_data const&, unsigned long&&)
+0000000000005cc0 0000000000000334 W tsl::elm::List::requestFocus(tsl::elm::Element*, tsl::FocusDirection)
+0000000000006000 0000000000000130 t std::_Function_handler<bool (unsigned long), (anonymous namespace)::GuiMain::createUI()::{lambda(unsigned long)#1}>::_M_manager(std::_Any_data&, std::_Any_data const&, std::_Manager_operation)
+0000000000006130 00000000000000f0 t std::_Function_handler<bool (unsigned long), (anonymous namespace)::GuiMain::createUI()::{lambda(unsigned long)#2}>::_M_invoke(std::_Any_data const&, unsigned long&&)
+0000000000006220 0000000000000384 W tsl::elm::ToggleListItem::onClick(unsigned long)
+00000000000065b0 0000000000000ae8 t stbtt__run_charstring(stbtt_fontinfo const*, int, stbtt__csctx*)
+00000000000070a0 00000000000003b0 T stbtt_FindGlyphIndex
+0000000000007450 00000000000001d4 T stbtt_GetGlyphBox
+0000000000007630 0000000000000940 T stbtt_GetGlyphShape
+0000000000007f70 00000000000000f4 T stbtt_GetGlyphHMetrics
+0000000000008070 000000000000010c T stbtt_GetGlyphBitmapBoxSubpixel
+0000000000008180 00000000000004ac T stbtt_Rasterize
+0000000000008630 0000000000000188 T stbtt_GetGlyphBitmapSubpixel
+00000000000087c0 00000000000001cc W tsl::gfx::Renderer::setPixelBlendDst(int, int, tsl::Color)
+0000000000008990 0000000000000454 W tsl::elm::Element::drawHighlight(tsl::gfx::Renderer*)
+0000000000008df0 000000000000046c W tsl::elm::TrackBar::drawHighlight(tsl::gfx::Renderer*)
+0000000000009260 000000000000025c W tsl::gfx::Renderer::drawRect(int, int, int, int, tsl::Color)
+00000000000094c0 00000000000002cc W tsl::elm::Element::drawFocusBackground(tsl::gfx::Renderer*)
+0000000000009790 00000000000005b8 W tsl::gfx::Renderer::limitStringLength(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, bool, float, int)
+0000000000009d50 000000000000018c W tsl::gfx::Renderer::initFonts()
+0000000000009ee0 0000000000000210 W tsl::gfx::Renderer::init()::{lambda()#1}::operator()() const
+000000000000a0f0 0000000000000048 W tsl::elm::Element::invalidate()
+000000000000a140 0000000000000144 W tsl::elm::ListItem::ListItem(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&)
+000000000000a140 0000000000000144 W tsl::elm::ListItem::ListItem(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&)
+000000000000a290 0000000000000140 W tsl::Gui::requestFocus(tsl::elm::Element*, tsl::FocusDirection, bool)
+000000000000a3d0 00000000000000ec W tsl::Overlay::goBack()
+000000000000a4c0 0000000000000a08 W tsl::Overlay::handleInput(unsigned long, unsigned long, bool, HidTouchState const&, HidAnalogStickState, HidAnalogStickState)
+000000000000aed0 0000000000000844 t int tsl::loop<(anonymous namespace)::OverlayMain, (tsl::impl::LaunchFlags)1>(int, char**) [clone .isra.0]
+000000000000b720 0000000000000068 T __appInit
+000000000000b790 0000000000000024 T __appExit
+000000000000b7c0 000000000000008c W void std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::_M_construct<true>(char const*, unsigned long)
+000000000000b850 0000000000001754 t (anonymous namespace)::GuiMain::createUI()
+000000000000cfb0 000000000000015c W std::_Rb_tree<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::pair<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const, std::map<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::less<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > >, std::allocator<std::pair<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > > >, std::_Select1st<std::pair<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const, std::map<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::less<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > >, std::allocator<std::pair<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > > > >, std::less<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > >, std::allocator<std::pair<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const, std::map<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::less<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > >, std::allocator<std::pair<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > > > > >::_M_get_insert_unique_pos(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&)
+000000000000d110 00000000000002c0 W std::_Rb_tree<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::pair<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const, std::map<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::less<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > >, std::allocator<std::pair<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > > >, std::_Select1st<std::pair<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const, std::map<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::less<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > >, std::allocator<std::pair<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > > > >, std::less<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > >, std::allocator<std::pair<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const, std::map<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::less<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > >, std::allocator<std::pair<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > > > > >::_M_get_insert_hint_unique_pos(std::_Rb_tree_const_iterator<std::pair<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const, std::map<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::less<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > >, std::allocator<std::pair<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > > > >, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&)
+000000000000d3d0 000000000000015c W std::_Rb_tree<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::pair<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > >, std::_Select1st<std::pair<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > >, std::less<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > >, std::allocator<std::pair<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > >::_M_get_insert_unique_pos(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&)
+000000000000d530 00000000000002c0 W std::_Rb_tree<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::pair<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > >, std::_Select1st<std::pair<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > >, std::less<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > >, std::allocator<std::pair<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > >::_M_get_insert_hint_unique_pos(std::_Rb_tree_const_iterator<std::pair<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > >, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&)
+000000000000d7f0 0000000000000228 W std::_Rb_tree_iterator<std::pair<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > std::_Rb_tree<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::pair<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > >, std::_Select1st<std::pair<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > >, std::less<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > >, std::allocator<std::pair<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > >::_M_emplace_hint_unique<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >&, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >&>(std::_Rb_tree_const_iterator<std::pair<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > >, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >&, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >&)
+000000000000da20 00000000000011a0 t tsl::impl::backgroundEventPoller(void*)
+000000000000ebc0 00000000000001a0 W std::deque<tsl::gfx::ScissoringConfig, std::allocator<tsl::gfx::ScissoringConfig> >::_M_reallocate_map(unsigned long, bool)
+000000000000ed60 0000000000000154 t tsl::gfx::ScissoringConfig& std::deque<tsl::gfx::ScissoringConfig, std::allocator<tsl::gfx::ScissoringConfig> >::emplace_back<int&, int&, int&, int&>(int&, int&, int&, int&) [clone .isra.0]
+000000000000eec0 00000000000001b8 W tsl::elm::Element::frame(tsl::gfx::Renderer*)
+000000000000f080 0000000000000b84 W tsl::elm::List::draw(tsl::gfx::Renderer*)
+000000000000fc10 00000000000001c0 W std::_Hashtable<unsigned long, std::pair<unsigned long const, tsl::gfx::Renderer::drawString(char const*, bool, int, int, float, tsl::Color, long)::Glyph>, std::allocator<std::pair<unsigned long const, tsl::gfx::Renderer::drawString(char const*, bool, int, int, float, tsl::Color, long)::Glyph> >, std::__detail::_Select1st, std::equal_to<unsigned long>, std::hash<unsigned long>, std::__detail::_Mod_range_hashing, std::__detail::_Default_ranged_hash, std::__detail::_Prime_rehash_policy, std::__detail::_Hashtable_traits<false, false, true> >::_M_insert_unique_node(unsigned long, unsigned long, std::__detail::_Hash_node<std::pair<unsigned long const, tsl::gfx::Renderer::drawString(char const*, bool, int, int, float, tsl::Color, long)::Glyph>, false>*, unsigned long)
+000000000000fdd0 00000000000006f4 W tsl::gfx::Renderer::drawString(char const*, bool, int, int, float, tsl::Color, long)
+00000000000104d0 00000000000001e4 W tsl::elm::OverlayFrame::draw(tsl::gfx::Renderer*)
+00000000000106c0 00000000000002fc W tsl::elm::CategoryHeader::draw(tsl::gfx::Renderer*)
+00000000000109c0 0000000000000688 W tsl::elm::ListItem::draw(tsl::gfx::Renderer*)
+0000000000011050 0000000000000038 T eventCreate
+0000000000011090 000000000000000c T eventLoadRemote
+00000000000110a0 0000000000000034 T eventWait
+00000000000110e0 0000000000000014 T eventFire
+0000000000011100 0000000000000024 T eventClear
+0000000000011130 0000000000000054 T eventClose
+0000000000011190 00000000000000b0 T __libnx_init_thread
+0000000000011240 000000000000034c T threadCreate
+0000000000011590 00000000000000a4 T threadExit
+0000000000011640 00000000000000ac t _EntryWrap
+00000000000116f0 0000000000000008 T threadStart
+0000000000011700 000000000000002c T threadWaitForExit
+0000000000011730 00000000000000a4 T threadClose
+00000000000117e0 0000000000000010 T threadTlsGet
+00000000000117f0 0000000000000010 T threadTlsSet
+0000000000011800 00000000000000d8 T threadTlsAlloc
+00000000000118e0 0000000000000044 T threadTlsFree
+0000000000011930 0000000000000064 t _memregionInitWithInfo
+00000000000119a0 0000000000000004 W __libnx_virtmem_rng
+00000000000119b0 0000000000000164 t _memregionFindRandom
+0000000000011b20 0000000000000140 T virtmemSetup
+0000000000011c60 000000000000000c T virtmemLock
+0000000000011c70 000000000000000c T virtmemUnlock
+0000000000011c80 0000000000000050 T virtmemFindAslr
+0000000000011cd0 0000000000000050 T virtmemFindStack
+0000000000011d20 000000000000057c T waitObjects
+00000000000122a0 0000000000000118 T waitHandles
+00000000000123c0 00000000000000d4 t _appletCmdNoInOutU64.isra.0
+00000000000124a0 0000000000000010 T appletGetAppletType
+00000000000124b0 000000000000002c T appletCreateManagedDisplayLayer
+00000000000124e0 000000000000000c T appletGetAppletResourceUserId
+00000000000124f0 00000000000001c4 t _fatalCmd
+00000000000126c0 000000000000000c T fatalThrowWithPolicy
+00000000000126d0 0000000000000014 T fatalThrow
+00000000000126f0 00000000000000b4 t _fsCleanup
+00000000000127b0 000000000000028c t _fsFsOpenCommon
+0000000000012a40 00000000000000f8 t _fsObjectClose
+0000000000012b40 000000000000017c t _fsCmdGetSession.constprop.0
+0000000000012cc0 00000000000002f8 T fsInitialize
+0000000000012fc0 0000000000000048 T fsExit
+0000000000013010 0000000000000008 T fsOpenSdCardFileSystem
+0000000000013020 0000000000000008 T fsFsOpenFile
+0000000000013030 0000000000000004 T fsFsClose
+0000000000013040 0000000000000214 T fsFileRead
+0000000000013260 00000000000001d4 T fsFileGetSize
+0000000000013260 00000000000001d4 t fsFileGetSize.localalias
+0000000000013440 0000000000000004 T fsFileClose
+0000000000013450 000000000000012c t _hidCleanup
+0000000000013580 00000000000000d4 t _hidCmdInAruidNoOut
+0000000000013660 00000000000000e0 t _hidCmdInU32AruidNoOut
+0000000000013740 0000000000000194 t _hidGetStates
+00000000000138e0 000000000000026c T hidInitialize
+0000000000013b50 0000000000000048 T hidExit
+0000000000013ba0 000000000000000c T hidGetSharedmemAddr
+0000000000013bb0 0000000000000090 T hidGetNpadStyleSet
+0000000000013c40 0000000000000020 T hidInitializeTouchScreen
+0000000000013c60 0000000000000088 T hidGetTouchScreenStates
+0000000000013cf0 0000000000000084 T hidInitializeNpad
+0000000000013d80 00000000000000a4 T hidGetNpadStatesFullKey
+0000000000013e30 00000000000000a4 T hidGetNpadStatesHandheld
+0000000000013ee0 00000000000000a4 T hidGetNpadStatesJoyDual
+0000000000013f90 00000000000000a4 T hidGetNpadStatesJoyLeft
+0000000000014040 00000000000000a4 T hidGetNpadStatesJoyRight
+00000000000140f0 0000000000000144 T hidGetNpadStatesGc
+0000000000014240 00000000000000a8 T hidGetNpadStatesSystemExt
+00000000000142f0 0000000000000008 T hidSetSupportedNpadStyleSet
+0000000000014300 0000000000000100 T hidSetSupportedNpadIdType
+0000000000014400 00000000000000bc t _hidsysCmdNoIO
+00000000000144c0 00000000000000d8 t _hidsysCmdInU64InBoolNoOut
+00000000000145a0 00000000000000dc t _hidsysCmdInU64InBufFixedNoOut
+0000000000014680 0000000000000078 t _hidsysCleanup
+0000000000014700 00000000000000f0 t _hidsysCmdInU32OutBufFixedOutPtrFixed.constprop.0
+00000000000147f0 0000000000000100 t _hidsysCmdInPidAruidOutEvent
+00000000000148f0 00000000000000b0 T hidsysInitialize
+00000000000149a0 0000000000000048 T hidsysExit
+00000000000149f0 000000000000000c T hidsysGetServiceSession
+0000000000014a00 0000000000000008 T hidsysAcquireHomeButtonEventHandle
+0000000000014a10 0000000000000008 T hidsysAcquireSleepButtonEventHandle
+0000000000014a20 00000000000000e8 T hidsysGetUniquePadIds
+0000000000014b10 00000000000000fc T hidsysGetUniquePadType
+0000000000014c10 000000000000004c T hidsysSetAllCustomButtonConfigEnabled
+0000000000014c60 0000000000000030 T hidsysSetAllDefaultButtonConfig
+0000000000014c90 0000000000000050 T hidsysSetHidButtonConfigEmbedded
+0000000000014ce0 0000000000000050 T hidsysSetHidButtonConfigFull
+0000000000014d30 0000000000000050 T hidsysSetHidButtonConfigLeft
+0000000000014d80 0000000000000050 T hidsysSetHidButtonConfigRight
+0000000000014dd0 0000000000000058 T hidsysGetButtonConfigStorageEmbedded
+0000000000014e30 0000000000000058 T hidsysGetButtonConfigStorageFull
+0000000000014e90 0000000000000058 T hidsysGetButtonConfigStorageLeft
+0000000000014ef0 0000000000000058 T hidsysGetButtonConfigStorageRight
+0000000000014f50 0000000000000090 t _plCleanup
+0000000000014fe0 00000000000000d0 t _plCmdInU32OutU32.constprop.0
+00000000000150b0 0000000000000180 t _plRequestLoadWait
+0000000000015230 00000000000001f0 T plInitialize
+0000000000015420 0000000000000048 T plExit
+0000000000015470 000000000000000c T plGetSharedmemAddr
+0000000000015480 00000000000000fc T plGetSharedFontByType
+0000000000015580 00000000000000d0 t _pmCmdInU64OutU64
+0000000000015650 0000000000000078 t _pmdmntCleanup
+00000000000156d0 00000000000000a0 T pmdmntInitialize
+0000000000015770 0000000000000048 T pmdmntExit
+00000000000157c0 0000000000000044 T pmdmntGetProcessId
+0000000000015810 00000000000000e4 T pmdmntGetApplicationProcessId
+0000000000015900 0000000000000078 t _setCleanup
+0000000000015980 0000000000000078 t _setsysCleanup
+0000000000015a00 00000000000000c8 t _setCmdNoInOutU32.isra.0
+0000000000015ad0 00000000000000c8 t _setCmdNoInOut64.isra.0
+0000000000015ba0 00000000000000a0 T setInitialize
+0000000000015c40 0000000000000048 T setExit
+0000000000015c90 00000000000000a0 T setsysInitialize
+0000000000015d30 0000000000000048 T setsysExit
+0000000000015d80 000000000000001c T setGetLanguageCode
+0000000000015da0 0000000000000004 T setGetSystemLanguage
+0000000000015db0 0000000000000070 T setGetAvailableLanguageCodeCount
+0000000000015e20 0000000000000174 T setGetAvailableLanguageCodes
+0000000000015fa0 0000000000000108 T setMakeLanguage
+00000000000160b0 00000000000000cc t _smCmifCmdInPid
+0000000000016180 0000000000000078 t _smCleanup
+0000000000016200 0000000000000048 T smAddOverrideHandle
+0000000000016250 0000000000000054 T smGetServiceOverride
+00000000000162b0 00000000000001ac T smInitialize
+0000000000016460 0000000000000048 T smExit
+00000000000164b0 00000000000000d0 T smGetServiceOriginal
+0000000000016580 0000000000000120 T smGetServiceWrapper
+00000000000166a0 0000000000000230 t _viCleanup
+00000000000168d0 0000000000000100 t _viCmdGetSessionNoParams.constprop.0
+00000000000169d0 0000000000000368 T viInitialize
+0000000000016d40 0000000000000048 T viExit
+0000000000016d90 000000000000000c T viGetSession_IHOSBinderDriverRelay
+0000000000016da0 000000000000000c T viGetSession_IManagerDisplayService
+0000000000016db0 000000000000010c T viOpenDisplay
+0000000000016ec0 00000000000000ec T viCloseDisplay
+0000000000016fb0 0000000000000108 T viGetDisplayVsyncEvent
+00000000000170c0 00000000000000f8 T viGetZOrderCountMax
+00000000000171c0 0000000000000108 T viCreateManagedLayer
+00000000000172d0 00000000000000d0 T viDestroyManagedLayer
+00000000000173a0 00000000000000ec T viSetLayerSize
+0000000000017490 00000000000000d8 T viSetLayerZ
+0000000000017570 00000000000000e8 T viSetLayerPosition
+0000000000017660 00000000000000f4 T viCloseLayer
+0000000000017760 0000000000000394 T viCreateLayer
+0000000000017b00 00000000000000d8 T viSetLayerScalingMode
+0000000000017be0 0000000000000084 T framebufferClose
+0000000000017c70 0000000000000290 T framebufferCreate
+0000000000017f00 000000000000007c T framebufferBegin
+0000000000017f80 0000000000000198 T framebufferEnd
+0000000000018120 0000000000000024 T nwindowIsValid
+0000000000018150 000000000000007c T nwindowClose
+00000000000181d0 00000000000000f8 T nwindowCreate
+00000000000182d0 0000000000000038 T nwindowCreateFromLayer
+0000000000018310 0000000000000084 T nwindowSetDimensions
+00000000000183a0 0000000000000180 T nwindowConfigureBuffer
+0000000000018520 00000000000001cc T nwindowDequeueBuffer
+00000000000186f0 000000000000012c T nwindowQueueBuffer
+0000000000018820 00000000000000bc T nwindowReleaseBuffers
+00000000000188e0 0000000000000014 W __libnx_aligned_alloc
+0000000000018900 0000000000000004 W __libnx_free
+0000000000018910 000000000000001c W diagAbortWithResult
+0000000000018930 0000000000000208 T envSetup
+0000000000018b40 0000000000000020 T envGetMainThreadHandle
+0000000000018b60 000000000000000c T envIsNso
+0000000000018b70 0000000000000014 T envHasHeapOverride
+0000000000018b90 000000000000000c T envGetHeapOverrideAddr
+0000000000018ba0 000000000000000c T envGetHeapOverrideSize
+0000000000018bb0 0000000000000014 T envHasArgv
+0000000000018bd0 000000000000000c T envGetArgv
+0000000000018be0 000000000000000c T envGetExitFuncPtr
+0000000000018bf0 000000000000000c T envHasRandomSeed
+0000000000018c00 0000000000000010 T envGetRandomSeed
+0000000000018c10 0000000000000014 T hosversionGet
+0000000000018c30 0000000000000010 T hosversionSet
+0000000000018c40 000000000000009c T padConfigureInput
+0000000000018ce0 0000000000000024 T padInitializeWithMask
+0000000000018d10 000000000000029c T padUpdate
+0000000000018fb0 0000000000000128 T decode_utf8
+00000000000190d8 T armDCacheFlush
+0000000000019108 t armDCacheFlush_L0
+0000000000019124 T svcSetHeapSize
+0000000000019138 T svcSetMemoryPermission
+0000000000019140 T svcSetMemoryAttribute
+0000000000019148 T svcMapMemory
+0000000000019150 T svcUnmapMemory
+0000000000019158 T svcQueryMemory
+000000000001916c T svcExitProcess
+0000000000019174 T svcCreateThread
+0000000000019188 T svcStartThread
+0000000000019190 T svcExitThread
+0000000000019198 T svcSleepThread
+00000000000191a0 T svcSignalEvent
+00000000000191a8 T svcClearEvent
+00000000000191b0 T svcMapSharedMemory
+00000000000191b8 T svcUnmapSharedMemory
+00000000000191c0 T svcCreateTransferMemory
+00000000000191d4 T svcCloseHandle
+00000000000191dc T svcResetSignal
+00000000000191e4 T svcWaitSynchronization
+00000000000191f8 T svcArbitrateLock
+0000000000019200 T svcArbitrateUnlock
+0000000000019208 T svcWaitProcessWideKeyAtomic
+0000000000019210 T svcSignalProcessWideKey
+0000000000019218 T svcConnectToNamedPort
+000000000001922c T svcSendSyncRequest
+0000000000019234 T svcBreak
+000000000001923c T svcReturnFromException
+0000000000019244 T svcGetInfo
+0000000000019258 T svcCreateEvent
+0000000000019270 T svcUnmapTransferMemory
+0000000000019278 T __aarch64_read_tp
+0000000000019290 00000000000000c8 T mutexLock
+0000000000019360 0000000000000068 T mutexUnlock
+00000000000193d0 000000000000001c T mutexIsLockedByCurrentThread
+00000000000193f0 0000000000000050 T rmutexLock
+0000000000019440 0000000000000018 T rmutexUnlock
+0000000000019460 0000000000000410 T randomGet
+0000000000019870 0000000000000020 T randomGet64
+0000000000019890 0000000000000014 T shmemLoadRemote
+00000000000198b0 0000000000000070 T shmemMap
+0000000000019920 0000000000000034 T shmemUnmap
+0000000000019960 000000000000004c T shmemClose
+00000000000199b0 00000000000000a8 T tmemCreate
+0000000000019a60 0000000000000034 T tmemUnmap
+0000000000019aa0 0000000000000030 T tmemCloseHandle
+0000000000019ad0 000000000000009c T tmemWaitForPermission
+0000000000019b70 0000000000000050 T tmemClose
+0000000000019bc0 0000000000000184 T sessionmgrCreate
+0000000000019d50 0000000000000084 T sessionmgrClose
+0000000000019de0 00000000000000a8 T sessionmgrAttachClient
+0000000000019e90 0000000000000060 T sessionmgrDetachClient
+0000000000019ef0 00000000000000d0 t _nvCleanup
+0000000000019fc0 00000000000000d4 t _nvCmdInitialize.constprop.0
+000000000001a0a0 0000000000000018 W __nx_nv_create_tmem
+000000000001a0c0 00000000000003a8 T nvInitialize
+000000000001a470 0000000000000048 T nvExit
+000000000001a4c0 00000000000000f4 T nvConvertError
+000000000001a5c0 0000000000000114 T nvOpen
+000000000001a6e0 0000000000000310 T nvIoctl
+000000000001a9f0 00000000000000d4 T nvClose
+000000000001aad0 000000000000010c T nvQueryEvent
+000000000001abe0 0000000000000074 t _nvFenceCleanup
+000000000001ac60 0000000000000098 T nvFenceInit
+000000000001ad00 0000000000000048 T nvFenceExit
+000000000001ad50 0000000000000290 T nvFenceWait
+000000000001afe0 000000000000007c T nvMultiFenceWait
+000000000001b060 00000000000000ac T nvMapInit
+000000000001b110 0000000000000074 T nvMapExit
+000000000001b190 000000000000008c T nvMapClose
+000000000001b220 0000000000000160 T nvMapCreate
+000000000001b380 0000000000000024 T nvioctlNvhostCtrl_EventSignal
+000000000001b3b0 000000000000003c T nvioctlNvhostCtrl_EventWait
+000000000001b3f0 0000000000000028 T nvioctlNvhostCtrl_EventWaitAsync
+000000000001b420 0000000000000024 T nvioctlNvhostCtrl_EventRegister
+000000000001b450 0000000000000024 T nvioctlNvhostCtrl_EventUnregister
+000000000001b480 000000000000003c T nvioctlNvmap_Create
+000000000001b4c0 0000000000000030 T nvioctlNvmap_Alloc
+000000000001b4f0 0000000000000030 T nvioctlNvmap_Free
+000000000001b520 000000000000003c T nvioctlNvmap_GetId
+000000000001b560 000000000000001c T binderCreate
+000000000001b580 000000000000035c T binderTransactParcel
+000000000001b8e0 00000000000000e8 T binderConvertErrorCode
+000000000001b9d0 0000000000000124 T binderAdjustRefcount
+000000000001bb00 000000000000009c T binderInitSession
+000000000001bba0 000000000000005c T binderClose
+000000000001bc00 0000000000000154 T binderGetNativeHandle
+000000000001bd60 00000000000000c8 T bqRequestBuffer
+000000000001be30 0000000000000128 T bqDequeueBuffer
+000000000001bf60 00000000000000c8 T bqQueueBuffer
+000000000001c030 0000000000000084 T bqCancelBuffer
+000000000001c0c0 00000000000000d0 T bqConnect
+000000000001c190 0000000000000088 T bqDisconnect
+000000000001c220 0000000000000194 T bqSetPreallocatedBuffer
+000000000001c3c0 0000000000000030 T parcelCreate
+000000000001c3f0 0000000000000174 T parcelTransact
+000000000001c570 0000000000000080 T parcelWriteData
+000000000001c5f0 0000000000000088 T parcelReadData
+000000000001c680 0000000000000020 T parcelWriteInt32
+000000000001c6a0 0000000000000020 T parcelWriteUInt32
+000000000001c6c0 000000000000007c T parcelWriteString16
+000000000001c740 0000000000000030 T parcelWriteInterfaceToken
+000000000001c770 0000000000000024 T parcelReadInt32
+000000000001c7a0 0000000000000068 T parcelReadFlattenedObject
+000000000001c810 0000000000000044 T parcelWriteFlattenedObject
+000000000001c860 0000000000000314 W argvSetup
+000000000001cb80 00000000000001fc T __nx_dynamic
+000000000001cd80 00000000000000d0 W __libnx_initheap
+000000000001ce50 000000000000002c W __libnx_init
+000000000001ce80 000000000000001c W __libnx_exit
+000000000001cea0 000000000000001c T __syscall_exit
+000000000001cec0 0000000000000034 T __syscall_getreent
+000000000001cf00 0000000000000004 T __syscall_lock_acquire
+000000000001cf10 0000000000000004 T __syscall_lock_release
+000000000001cf20 0000000000000004 T __syscall_lock_acquire_recursive
+000000000001cf30 0000000000000004 T __syscall_lock_release_recursive
+000000000001cf40 000000000000001c T __syscall_cond_broadcast
+000000000001cf60 000000000000003c T __syscall_cond_wait
+000000000001cfa0 000000000000005c T __syscall_cond_wait_recursive
+000000000001d000 0000000000000040 T __syscall_tls_create
+000000000001d040 0000000000000018 T __syscall_tls_set
+000000000001d060 0000000000000004 T __syscall_tls_get
+000000000001d070 0000000000000018 T __syscall_tls_delete
+000000000001d090 00000000000000e8 T __syscall_clock_gettime
+000000000001d180 0000000000000098 T newlibSetup
+000000000001d220 00000000000000e8 T nxlinkSetup
+000000000001d308 W __libnx_exception_entry
+000000000001d394 t __libnx_exception_entry_start
+000000000001d4bc t __libnx_exception_entry_abort
+000000000001d4c0 t __libnx_exception_entry_end
+000000000001d4c8 T __libnx_exception_returnentry
+000000000001d4e0 0000000000000070 T condvarWaitTimeout
+000000000001d560 0000000000000010 T __cxxabiv1::__class_type_info::__do_find_public_src(long, void const*, __cxxabiv1::__class_type_info const*, void const*) const
+000000000001d580 0000000000000014 T __cxxabiv1::__class_type_info::~__class_type_info()
+000000000001d580 0000000000000014 T __cxxabiv1::__class_type_info::~__class_type_info()
+000000000001d5a0 0000000000000020 T __cxxabiv1::__class_type_info::~__class_type_info()
+000000000001d5c0 0000000000000090 T __cxxabiv1::__class_type_info::__do_upcast(__cxxabiv1::__class_type_info const*, void const*, __cxxabiv1::__class_type_info::__upcast_result&) const
+000000000001d5c0 0000000000000090 t __cxxabiv1::__class_type_info::__do_upcast(__cxxabiv1::__class_type_info const*, void const*, __cxxabiv1::__class_type_info::__upcast_result&) const [clone .localalias]
+000000000001d660 00000000000000a8 T __cxxabiv1::__class_type_info::__do_catch(std::type_info const*, void**, unsigned int) const
+000000000001d720 00000000000000ec T __cxxabiv1::__class_type_info::__do_dyncast(long, __cxxabiv1::__class_type_info::__sub_kind, __cxxabiv1::__class_type_info const*, void const*, __cxxabiv1::__class_type_info const*, void const*, __cxxabiv1::__class_type_info::__dyncast_result&) const
+000000000001d820 00000000000000ac T __cxxabiv1::__class_type_info::__do_upcast(__cxxabiv1::__class_type_info const*, void**) const
+000000000001d8e0 0000000000000004 T operator delete(void*, unsigned long)
+000000000001d900 00000000000001a0 T __dynamic_cast
+000000000001daa0 000000000000000c W __gnu_cxx::__concurrence_lock_error::what() const
+000000000001dac0 000000000000000c W __gnu_cxx::__concurrence_unlock_error::what() const
+000000000001dae0 000000000000000c W __gnu_cxx::__concurrence_broadcast_error::what() const
+000000000001db00 000000000000000c W __gnu_cxx::__concurrence_wait_error::what() const
+000000000001db20 0000000000000020 t (anonymous namespace)::init()
+000000000001db40 000000000000001c t (anonymous namespace)::init_static_cond()
+000000000001db60 0000000000000014 W __gnu_cxx::__concurrence_lock_error::~__concurrence_lock_error()
+000000000001db60 0000000000000014 W __gnu_cxx::__concurrence_lock_error::~__concurrence_lock_error()
+000000000001db80 0000000000000038 W __gnu_cxx::__concurrence_lock_error::~__concurrence_lock_error()
+000000000001dbc0 0000000000000014 W __gnu_cxx::__concurrence_wait_error::~__concurrence_wait_error()
+000000000001dbc0 0000000000000014 W __gnu_cxx::__concurrence_wait_error::~__concurrence_wait_error()
+000000000001dbe0 0000000000000038 W __gnu_cxx::__concurrence_wait_error::~__concurrence_wait_error()
+000000000001dc20 0000000000000014 W __gnu_cxx::__concurrence_unlock_error::~__concurrence_unlock_error()
+000000000001dc20 0000000000000014 W __gnu_cxx::__concurrence_unlock_error::~__concurrence_unlock_error()
+000000000001dc40 0000000000000038 W __gnu_cxx::__concurrence_unlock_error::~__concurrence_unlock_error()
+000000000001dc80 0000000000000014 W __gnu_cxx::__concurrence_broadcast_error::~__concurrence_broadcast_error()
+000000000001dc80 0000000000000014 W __gnu_cxx::__concurrence_broadcast_error::~__concurrence_broadcast_error()
+000000000001dca0 0000000000000038 W __gnu_cxx::__concurrence_broadcast_error::~__concurrence_broadcast_error()
+000000000001dce0 000000000000014c T __cxa_guard_acquire
+000000000001de40 0000000000000088 T __cxa_guard_release
+000000000001dee0 0000000000000068 T operator new(unsigned long)
+000000000001df60 0000000000000014 T __cxxabiv1::__si_class_type_info::~__si_class_type_info()
+000000000001df60 0000000000000014 T __cxxabiv1::__si_class_type_info::~__si_class_type_info()
+000000000001df80 0000000000000020 T __cxxabiv1::__si_class_type_info::~__si_class_type_info()
+000000000001dfa0 0000000000000194 T __cxxabiv1::__si_class_type_info::__do_dyncast(long, __cxxabiv1::__class_type_info::__sub_kind, __cxxabiv1::__class_type_info const*, void const*, __cxxabiv1::__class_type_info const*, void const*, __cxxabiv1::__class_type_info::__dyncast_result&) const
+000000000001e140 00000000000000a8 T __cxxabiv1::__si_class_type_info::__do_find_public_src(long, void const*, __cxxabiv1::__class_type_info const*, void const*) const
+000000000001e200 0000000000000064 T __cxxabiv1::__si_class_type_info::__do_upcast(__cxxabiv1::__class_type_info const*, void const*, __cxxabiv1::__class_type_info::__upcast_result&) const
+000000000001e280 0000000000000004 T std::type_info::~type_info()
+000000000001e280 0000000000000004 T std::type_info::~type_info()
+000000000001e2a0 0000000000000008 T std::type_info::__is_pointer_p() const
+000000000001e2a0 0000000000000008 T std::type_info::__is_function_p() const
+000000000001e2c0 0000000000000014 T std::__detail::_List_node_base::_M_hook(std::__detail::_List_node_base*)
+000000000001e2e0 0000000000000010 T std::__detail::_List_node_base::_M_unhook()
+000000000001e300 0000000000000050 T std::_Rb_tree_increment(std::_Rb_tree_node_base*)
+000000000001e360 0000000000000064 T std::_Rb_tree_decrement(std::_Rb_tree_node_base*)
+000000000001e3e0 00000000000002a4 T std::_Rb_tree_insert_and_rebalance(bool, std::_Rb_tree_node_base*, std::_Rb_tree_node_base*, std::_Rb_tree_node_base&)
+000000000001e6a0 000000000000002c T std::chrono::_V2::system_clock::now()
+000000000001e6e0 000000000000000c T std::bad_function_call::what() const
+000000000001e700 0000000000000014 T std::bad_function_call::~bad_function_call()
+000000000001e700 0000000000000014 T std::bad_function_call::~bad_function_call()
+000000000001e720 000000000000001c T std::bad_function_call::~bad_function_call()
+000000000001e740 00000000000000bc T std::__detail::_Prime_rehash_policy::_M_next_bkt(unsigned long) const
+000000000001e800 00000000000000a0 T std::__detail::_Prime_rehash_policy::_M_need_rehash(unsigned long, unsigned long, unsigned long) const
+000000000001e8a0 000000000000005c W std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::_M_create(unsigned long&, unsigned long)
+000000000001e900 0000000000000018 W std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::_M_dispose()
+000000000001e920 00000000000000fc W std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::_M_assign(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&)
+000000000001ea20 0000000000000128 W std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::_M_mutate(unsigned long, unsigned long, char const*, unsigned long)
+000000000001eb60 00000000000000a4 W std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::reserve(unsigned long)
+000000000001ec20 000000000000000c t (anonymous namespace)::generic_error_category::name() const
+000000000001ec40 0000000000000024 t (anonymous namespace)::generic_error_category::equivalent(int, std::error_condition const&) const
+000000000001ec80 0000000000000010 T std::_V2::error_category::default_error_condition(int) const
+000000000001ec80 0000000000000010 t std::_V2::error_category::default_error_condition(int) const [clone .localalias]
+000000000001eca0 0000000000000024 T std::_V2::error_category::equivalent(std::error_code const&, int) const
+000000000001ece0 0000000000000114 t (anonymous namespace)::strerror_string(int)
+000000000001ee00 0000000000000028 t (anonymous namespace)::system_error_category::message[abi:cxx11](int) const
+000000000001ee00 0000000000000028 t (anonymous namespace)::generic_error_category::message[abi:cxx11](int) const
+000000000001ee40 0000000000000014 T std::system_error::~system_error()
+000000000001ee40 0000000000000014 T std::system_error::~system_error()
+000000000001ee60 000000000000001c T std::system_error::~system_error()
+000000000001ee80 0000000000000084 T std::_V2::error_category::_M_message[abi:cxx11](int) const
+000000000001ef20 0000000000000004 T std::_V2::error_category::~error_category()
+000000000001ef20 0000000000000004 T std::_V2::error_category::~error_category()
+000000000001ef40 0000000000000010 t (anonymous namespace)::generic_error_category::~generic_error_category()
+000000000001ef40 0000000000000010 t (anonymous namespace)::generic_error_category::~generic_error_category()
+000000000001ef60 0000000000000030 t (anonymous namespace)::generic_error_category::~generic_error_category()
+000000000001efa0 000000000000000c T std::bad_alloc::what() const
+000000000001efc0 0000000000000014 T std::bad_alloc::~bad_alloc()
+000000000001efc0 0000000000000014 T std::bad_alloc::~bad_alloc()
+000000000001efe0 0000000000000020 T std::bad_alloc::~bad_alloc()
+000000000001f000 000000000000000c T std::bad_array_new_length::what() const
+000000000001f020 0000000000000014 T std::bad_array_new_length::~bad_array_new_length()
+000000000001f020 0000000000000014 T std::bad_array_new_length::~bad_array_new_length()
+000000000001f040 0000000000000020 T std::bad_array_new_length::~bad_array_new_length()
+000000000001f060 0000000000000004 T operator delete(void*)
+000000000001f080 0000000000000108 t (anonymous namespace)::pool::free(void*) [clone .constprop.0]
+000000000001f1a0 00000000000000c8 t (anonymous namespace)::pool::allocate(unsigned long) [clone .constprop.0]
+000000000001f280 0000000000000058 T __cxa_allocate_exception
+000000000001f2e0 0000000000000028 T __cxa_free_exception
+000000000001f320 000000000000009c T __cxa_begin_catch
+000000000001f3c0 0000000000000004 T std::exception::~exception()
+000000000001f3c0 0000000000000004 T std::exception::~exception()
+000000000001f3e0 0000000000000044 t eh_globals_dtor(void*)
+000000000001f440 0000000000000080 T __cxa_get_globals
+000000000001f4c0 000000000000007c t get_adjusted_ptr(std::type_info const*, std::type_info const*, void**)
+000000000001f540 0000000000000138 t read_encoded_value_with_base(unsigned char, unsigned long, unsigned char const*, unsigned long*)
+000000000001f680 0000000000000060 t base_of_encoded_value(unsigned char, _Unwind_Context*)
+000000000001f6e0 00000000000000f0 t check_exception_spec(lsda_header_info*, std::type_info const*, void*, long)
+000000000001f7e0 00000000000000f8 t parse_lsda_header(_Unwind_Context*, unsigned char const*, lsda_header_info*)
+000000000001f8e0 000000000000058c T __gxx_personality_v0
+000000000001fe80 0000000000000018 T __cxxabiv1::__terminate(void (*)())
+000000000001fea0 0000000000000010 T std::get_terminate()
+000000000001fec0 0000000000000010 T __cxxabiv1::__unexpected(void (*)())
+000000000001fee0 0000000000000010 T std::get_unexpected()
+000000000001ff00 0000000000000058 t __gxx_exception_cleanup(_Unwind_Reason_Code, _Unwind_Exception*)
+000000000001ff60 0000000000000054 T __cxa_init_primary_exception
+000000000001ffc0 000000000000005c T __cxa_throw
+0000000000020020 0000000000000010 T std::get_new_handler()
+0000000000020040 0000000000000008 T std::logic_error::what() const
+0000000000020040 0000000000000008 T std::runtime_error::what() const
+0000000000020060 0000000000000074 T std::logic_error::~logic_error()
+0000000000020060 0000000000000074 T std::logic_error::~logic_error()
+00000000000200e0 000000000000001c T std::logic_error::~logic_error()
+0000000000020100 0000000000000014 T std::length_error::~length_error()
+0000000000020100 0000000000000014 T std::length_error::~length_error()
+0000000000020120 000000000000001c T std::length_error::~length_error()
+0000000000020140 0000000000000014 T std::out_of_range::~out_of_range()
+0000000000020140 0000000000000014 T std::out_of_range::~out_of_range()
+0000000000020160 000000000000001c T std::out_of_range::~out_of_range()
+0000000000020180 0000000000000074 T std::runtime_error::~runtime_error()
+0000000000020180 0000000000000074 T std::runtime_error::~runtime_error()
+0000000000020200 000000000000001c T std::runtime_error::~runtime_error()
+0000000000020220 00000000000000f8 T std::logic_error::logic_error(char const*)
+0000000000020220 00000000000000f8 T std::logic_error::logic_error(char const*)
+0000000000020320 0000000000000030 T std::length_error::length_error(char const*)
+0000000000020320 0000000000000030 T std::length_error::length_error(char const*)
+0000000000020360 0000000000000030 T std::out_of_range::out_of_range(char const*)
+0000000000020360 0000000000000030 T std::out_of_range::out_of_range(char const*)
+00000000000203a0 00000000000000cc T std::__cow_string::__cow_string(char const*, unsigned long)
+00000000000203a0 00000000000000cc T std::__cow_string::__cow_string(char const*, unsigned long)
+0000000000020480 0000000000000080 W std::string::_Rep::_S_create(unsigned long, unsigned long, std::allocator<char> const&)
+0000000000020500 0000000000000004 W std::string::_Rep::_M_destroy(std::allocator<char> const&)
+0000000000020520 0000000000000008 T std::__cow_string::__cow_string(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&)
+0000000000020520 0000000000000008 T std::__cow_string::__cow_string(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&)
+0000000000020540 0000000000000044 T std::runtime_error::runtime_error(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&)
+0000000000020540 0000000000000044 T std::runtime_error::runtime_error(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&)
+00000000000205a0 000000000000018c T sinf
+0000000000020740 00000000000000dc T expf
+0000000000020820 0000000000000034 t with_errnof
+0000000000020860 0000000000000018 t xflowf
+0000000000020880 0000000000000008 t __math_uflowf
+00000000000208a0 000000000000000c t __math_may_uflowf
+00000000000208c0 0000000000000008 t __math_oflowf
+00000000000208e0 0000000000000020 t __math_invalidf
+0000000000020900 0000000000000298 t init_dwarf_reg_size_table
+0000000000020ba0 0000000000000174 t uw_install_context_1
+0000000000020d20 0000000000000180 t read_encoded_value
+0000000000020ea0 00000000000007d8 t execute_stack_op
+0000000000021680 0000000000000334 t uw_update_context_1
+00000000000219c0 00000000000000f8 t uw_update_context
+0000000000021ac0 0000000000000850 t execute_cfa_program_specialized
+0000000000022320 0000000000000888 t execute_cfa_program_generic
+0000000000022bc0 0000000000000440 t uw_frame_state_for
+0000000000023000 000000000000036c t uw_init_context_1
+0000000000023380 0000000000000140 t _Unwind_RaiseException_Phase2
+00000000000234c0 0000000000000154 t _Unwind_ForcedUnwind_Phase2
+0000000000023620 0000000000000050 t _Unwind_SetGR
+0000000000023680 0000000000000014 t _Unwind_GetIPInfo
+00000000000236a0 0000000000000008 t _Unwind_SetIP
+00000000000236c0 0000000000000008 t _Unwind_GetLanguageSpecificData
+00000000000236e0 0000000000000008 t _Unwind_GetRegionStart
+0000000000023700 0000000000000008 t _Unwind_GetDataRelBase
+0000000000023720 0000000000000008 t _Unwind_GetTextRelBase
+0000000000023740 0000000000000004 t _Unwind_DebugHook
+0000000000023760 00000000000001a0 t _Unwind_RaiseException
+0000000000023900 000000000000012c t _Unwind_Resume
+0000000000023a40 000000000000001c t _Unwind_DeleteException
+0000000000023a60 0000000000000018 t fde_unencoded_compare
+0000000000023a80 000000000000002c t fde_unencoded_extract
+0000000000023ac0 00000000000000f0 t frame_downheap
+0000000000023bc0 0000000000000138 t read_encoded_value_with_base
+0000000000023d00 000000000000021c t fde_radixsort
+0000000000023f20 0000000000000114 t __deregister_frame_info_bases.part.0
+0000000000024040 0000000000000128 t get_cie_encoding
+0000000000024180 00000000000000d8 t fde_mixed_encoding_extract
+0000000000024260 00000000000001e8 t classify_object_over_fdes.constprop.0
+0000000000024460 00000000000000b8 t fde_single_encoding_extract
+0000000000024520 00000000000000a4 t fde_single_encoding_compare
+00000000000245e0 000000000000010c t fde_mixed_encoding_compare
+0000000000024700 0000000000000234 t add_fdes.isra.0
+0000000000024940 00000000000002d8 t linear_search_fdes
+0000000000024c20 0000000000000544 t search_object
+0000000000025180 0000000000000060 t __register_frame_info
+00000000000251e0 0000000000000018 t __deregister_frame_info
+0000000000025200 00000000000001cc t _Unwind_Find_FDE
+00000000000253d0 0000000000000030 T __arm_za_disable
+00000000000253d0 0000000000000030 t __libgcc_arm_za_disable
+0000000000025400 00000000000000a0 T __arm_tpidr2_save
+0000000000025400 00000000000000a0 t __libgcc_arm_tpidr2_save
+00000000000254a0 0000000000000038 T rand
+00000000000254e0 0000000000000024 T getenv
+0000000000025540 00000000000000cc T strchr
+0000000000025620 0000000000000064 T __assert_func
+00000000000256a0 0000000000000008 T iswspace
+00000000000256c0 000000000000022c T memcpy
+00000000000256c0 T memmove
+0000000000025900 0000000000000104 T memset
+0000000000025a20 0000000000000074 T strcasecmp
+0000000000025aa0 00000000000000f8 T snprintf
+0000000000025ba0 00000000000001a4 t _strtoul_l.isra.0
+0000000000025d60 0000000000000040 T strtoul
+0000000000025dc0 000000000000012c T strcpy
+0000000000025f00 0000000000000080 T fiprintf
+0000000000025f80 0000000000000018 T isspace
+0000000000025fa0 000000000000002c T aligned_alloc
+0000000000025fe0 000000000000018c T _memalign_r
+0000000000026180 0000000000000014 T __errno
+00000000000261a0 0000000000000018 T abort
+00000000000261c0 0000000000000130 T strlen
+0000000000026300 00000000000001b4 T strncmp
+00000000000264c0 0000000000000840 T _malloc_r
+0000000000026d00 00000000000001c8 T memcmp
+0000000000026ee0 000000000000011c T _malloc_trim_r
+0000000000027000 00000000000002d8 T _free_r
+00000000000272e0 000000000000001c t stdio_exit_handler
+0000000000027300 000000000000006c t cleanup_stdio
+0000000000027380 0000000000000128 t global_stdio_init.part.0
+00000000000274c0 000000000000000c T __sfp_lock_acquire
+00000000000274e0 000000000000000c T __sfp_lock_release
+0000000000027500 0000000000000054 T __sinit
+0000000000027560 00000000000000a4 T __libc_init_array
+0000000000027620 00000000000000ac T strncpy
+00000000000276e0 0000000000000038 T malloc
+0000000000027720 000000000000001c T free
+0000000000027740 00000000000000f4 T _findenv_r
+0000000000027840 000000000000004c T __sread
+00000000000278a0 0000000000000070 T __swrite
+0000000000027920 0000000000000050 T __sseek
+0000000000027980 0000000000000008 T __sclose
+00000000000279a0 0000000000000048 T iswspace_l
+0000000000027a00 000000000000000c T __malloc_lock
+0000000000027a20 000000000000000c T __malloc_unlock
+0000000000027a40 0000000000000130 T _fclose_r
+0000000000027b70 0000000000000790 t get_arg
+0000000000028300 0000000000003a84 T _svfprintf_r
+000000000002bda0 0000000000000014 T atexit
+000000000002bdc0 0000000000000134 T strcmp
+000000000002bef4 0000000000000790 t get_arg
+000000000002c684 0000000000002964 T _vfiprintf_r
+000000000002efe8 00000000000000cc t __sbprintf
+000000000002f0c0 00000000000000b0 T __xpg_strerror_r
+000000000002f180 00000000000000dc T memchr
+000000000002f260 000000000000007c T frexp
+000000000002f2e0 000000000000000c T __env_lock
+000000000002f300 000000000000000c T __env_unlock
+000000000002f320 0000000000000098 T _fwalk_sglue
+000000000002f3c0 00000000000000d0 T _wcrtomb_r
+000000000002f4a0 00000000000000c8 T __ssprint_r
+000000000002f580 000000000000009c T _raise_r
+000000000002f620 000000000000001c T raise
+000000000002f640 0000000000000418 T _strerror_r
+000000000002fa60 000000000000002c T __locale_mb_cur_max
+000000000002faa0 00000000000001ec T __sflush_r
+000000000002fca0 00000000000000bc T _fflush_r
+000000000002fd60 0000000000000038 T __sprint_r
+000000000002fda0 0000000000000084 T category
+000000000002fe40 00000000000001a4 t quorem
+0000000000030000 00000000000012f0 T _dtoa_r
+0000000000031300 0000000000000010 T _wcsrtombs_r
+0000000000031320 000000000000012c T __swsetup_r
+0000000000031460 00000000000000dc T __register_exitproc
+0000000000031540 0000000000000008 T __localeconv_l
+0000000000031560 0000000000000028 T _localeconv_r
+00000000000315a0 0000000000000568 T _realloc_r
+0000000000031b20 0000000000000008 T _user_strerror
+0000000000031b40 0000000000000188 T __ssputs_r
+0000000000031ce0 00000000000000e0 T __utf8_wctomb
+0000000000031dc0 0000000000000188 T _wcsnrtombs_l
+0000000000031f60 0000000000000054 T _wcsnrtombs_r
+0000000000031fc0 00000000000000a4 T _Balloc
+0000000000032080 0000000000000020 T _Bfree
+00000000000320a0 0000000000000118 T __multadd
+00000000000321c0 0000000000000094 T __hi0bits
+0000000000032260 0000000000000100 T __lo0bits
+0000000000032360 000000000000004c T __i2b
+00000000000323c0 0000000000000210 T __multiply
+00000000000325e0 0000000000000104 T __pow5mult
+0000000000032700 0000000000000174 T __lshift
+0000000000032880 0000000000000050 T __mcmp
+00000000000328e0 00000000000001c4 T __mdiff
+0000000000032ac0 000000000000014c T __d2b
+0000000000032c20 00000000000002dc T __utf8_mbtowc
+0000000000032f00 00000000000004a4 T __sfvwrite_r
+00000000000333c0 00000000000000b0 T __swhatbuf_r
+0000000000033480 00000000000000e8 T __smakebuf_r
+0000000000033580 00000000000000bc T _calloc_r
+0000000000033640 0000000000000194 T __call_exitprocs
+00000000000337e0 0000000000000020 T _exit
+0000000000033800 0000000000000030 T clock_gettime
+0000000000033840 000000000000009c T _fstat_r
+00000000000338e0 0000000000000010 T _getpid_r
+0000000000033900 0000000000000020 T __getreent
+0000000000033920 0000000000000060 T __get_handle
+0000000000033980 00000000000000f4 T _close_r
+0000000000033a80 0000000000000008 t null_write
+0000000000033aa0 0000000000000008 T _isatty_r
+0000000000033ac0 0000000000000010 T _kill_r
+0000000000033ae0 00000000000000a0 T _lseek_r
+0000000000033b80 000000000000006c T pthread_mutex_lock
+0000000000033c00 000000000000006c T pthread_mutex_unlock
+0000000000033c80 0000000000000014 T pthread_cond_broadcast
+0000000000033ca0 0000000000000054 T pthread_cond_wait
+0000000000033d00 00000000000000d4 T pthread_once
+0000000000033de0 0000000000000024 T pthread_key_create
+0000000000033e20 0000000000000018 T pthread_setspecific
+0000000000033e40 0000000000000018 T pthread_getspecific
+0000000000033e60 0000000000000018 T pthread_key_delete
+0000000000033e80 00000000000000b0 T _read_r
+0000000000033f40 0000000000000078 W _sbrk_r
+0000000000033fc0 0000000000000014 T __libc_lock_acquire
+0000000000033fe0 0000000000000014 T __libc_lock_release
+0000000000034000 0000000000000014 T __libc_lock_acquire_recursive
+0000000000034020 0000000000000014 T __libc_lock_release_recursive
+0000000000034040 0000000000000018 T __libc_cond_broadcast
+0000000000034060 0000000000000018 T __libc_cond_wait
+0000000000034080 0000000000000018 T __libc_cond_wait_recursive
+00000000000340a0 00000000000000b0 T _write_r
+0000000000034160 0000000000000394 t __trunctfdf2
+0000000000034500 0000000000000070 t __sfp_handle_exceptions
+0000000000034570 T _init
+00000000000345a8 T _fini
+0000000000036628 0000000000000013 V typeinfo name for tsl::elm::Element
+0000000000036640 0000000000000019 V typeinfo name for tsl::elm::OverlayFrame
+0000000000036660 0000000000000010 V typeinfo name for tsl::elm::List
+0000000000036670 0000000000000014 V typeinfo name for tsl::elm::ListItem
+0000000000036688 000000000000001b V typeinfo name for tsl::elm::CategoryHeader
+00000000000366a8 000000000000000b V typeinfo name for tsl::Gui
+00000000000366b8 000000000000000f V typeinfo name for tsl::Overlay
+00000000000366c8 000000000000001a r typeinfo name for (anonymous namespace)::GuiMain
+00000000000366e8 000000000000001f r typeinfo name for (anonymous namespace)::OverlayMain
+0000000000036708 000000000000002a V typeinfo name for tsl::elm::Element::m_clickListener::{lambda(unsigned long)#1}
+0000000000036738 000000000000002b r typeinfo name for (anonymous namespace)::GuiMain::createUI()::{lambda(unsigned long)#1}
+0000000000036768 000000000000002c r typeinfo name for (anonymous namespace)::GuiMain::createUI()::{lambda(unsigned long)#2}
+00000000000367d0 0000000000000038 r g_nvColorFmtTable
+0000000000036808 0000000000000024 r s_emptyFence.0
+00000000000368a0 0000000000000023 r g_bq_InterfaceDescriptor
+00000000000368c8 0000000000000022 V typeinfo name for __cxxabiv1::__class_type_info
+00000000000368f0 0000000000000027 V typeinfo name for __gnu_cxx::__concurrence_lock_error
+0000000000036918 0000000000000029 V typeinfo name for __gnu_cxx::__concurrence_unlock_error
+0000000000036948 000000000000002c V typeinfo name for __gnu_cxx::__concurrence_broadcast_error
+0000000000036978 0000000000000027 V typeinfo name for __gnu_cxx::__concurrence_wait_error
+00000000000369a0 0000000000000025 V typeinfo name for __cxxabiv1::__si_class_type_info
+00000000000369c8 000000000000000d V typeinfo name for std::type_info
+00000000000369d8 0000000000000016 V typeinfo name for std::bad_function_call
+00000000000369f0 000000000000000e r std::__detail::_Prime_rehash_policy::_M_next_bkt(unsigned long) const::__fast_bkt
+0000000000036a00 0000000000000988 R std::__detail::__prime_list
+0000000000037388 0000000000000019 V typeinfo name for std::_V2::error_category
+00000000000373a8 0000000000000011 V typeinfo name for std::system_error
+00000000000373c0 000000000000002a r typeinfo name for (anonymous namespace)::generic_error_category
+00000000000373f0 000000000000000d V typeinfo name for std::bad_alloc
+0000000000037400 0000000000000019 V typeinfo name for std::bad_array_new_length
+0000000000037420 000000000000000d V typeinfo name for std::exception
+0000000000037430 0000000000000020 V typeinfo name for __cxxabiv1::__forced_unwind
+0000000000037450 0000000000000024 V typeinfo name for __cxxabiv1::__foreign_exception
+0000000000037478 0000000000000010 V typeinfo name for std::logic_error
+0000000000037488 0000000000000011 V typeinfo name for std::length_error
+00000000000374a0 0000000000000011 V typeinfo name for std::out_of_range
+00000000000374b8 0000000000000012 V typeinfo name for std::runtime_error
+00000000000374f0 0000000000000060 R __inv_pio4
+0000000000037550 00000000000000e0 R __sincosf_table
+0000000000037630 0000000000000148 R __exp2f_data
+0000000000037890 0000000000000008 r terminator.0
+0000000000037898 0000000000000001 R __aarch64_have_sme
+00000000000379f0 0000000000000010 r zeroes.0
+0000000000037a00 0000000000000010 r blanks.1
+0000000000037b10 0000000000000010 r zeroes.0
+0000000000037b20 0000000000000010 r blanks.1
+0000000000037b30 0000000000000101 R _ctype_
+0000000000037c38 000000000000006c R __action_table
+0000000000037ca8 000000000000006c R __state_table
+0000000000037d18 0000000000000100 R __chclass
+0000000000037f38 00000000000037f8 r categories
+000000000003b730 000000000000000c r p05.0
+000000000003b740 0000000000000028 R __mprec_bigtens
+000000000003b768 00000000000000c8 R __mprec_tens
+000000000003b830 r __tls_align
+000000000003b918 r __EH_FRAME_BEGIN__
+000000000003b918 r __eh_frame_hdr_end
+000000000003b918 r __eh_frame_hdr_start
+0000000000043434 r __FRAME_END__
+0000000000044000 d __frame_dummy_init_array_entry
+0000000000044000 d __init_array_start
+0000000000044000 d __preinit_array_end
+0000000000044000 d __preinit_array_start
+0000000000044000 d __relro_start
+0000000000044018 d __do_global_dtors_aux_fini_array_entry
+0000000000044018 d __fini_array_start
+0000000000044018 d __init_array_end
+0000000000044030 d __fini_array_end
+0000000000044030 0000000000000078 V vtable for tsl::elm::OverlayFrame
+00000000000440a8 00000000000000a8 V vtable for tsl::elm::List
+0000000000044150 0000000000000078 V vtable for tsl::elm::ListItem
+00000000000441c8 0000000000000078 V vtable for tsl::elm::CategoryHeader
+0000000000044240 0000000000000038 d vtable for (anonymous namespace)::GuiMain
+0000000000044278 0000000000000048 d vtable for (anonymous namespace)::OverlayMain
+00000000000442c0 00000000000001b0 d tsl::impl::KEYS_INFO
+0000000000044470 0000000000000100 D dotab_stdnull
+0000000000044570 0000000000000010 V typeinfo for tsl::elm::Element
+0000000000044580 0000000000000018 V typeinfo for tsl::elm::OverlayFrame
+0000000000044598 0000000000000018 V typeinfo for tsl::elm::List
+00000000000445b0 0000000000000018 V typeinfo for tsl::elm::ListItem
+00000000000445c8 0000000000000018 V typeinfo for tsl::elm::CategoryHeader
+00000000000445e0 0000000000000010 V typeinfo for tsl::Gui
+00000000000445f0 0000000000000010 V typeinfo for tsl::Overlay
+0000000000044600 0000000000000018 d typeinfo for (anonymous namespace)::GuiMain
+0000000000044618 0000000000000018 d typeinfo for (anonymous namespace)::OverlayMain
+0000000000044630 0000000000000010 V typeinfo for tsl::elm::Element::m_clickListener::{lambda(unsigned long)#1}
+0000000000044640 0000000000000010 d typeinfo for (anonymous namespace)::GuiMain::createUI()::{lambda(unsigned long)#1}
+0000000000044650 0000000000000010 d typeinfo for (anonymous namespace)::GuiMain::createUI()::{lambda(unsigned long)#2}
+0000000000044660 0000000000000078 V vtable for tsl::elm::Element
+00000000000446d8 0000000000000038 V vtable for tsl::Gui
+0000000000044710 0000000000000048 V vtable for tsl::Overlay
+0000000000044758 0000000000000018 V typeinfo for __cxxabiv1::__class_type_info
+0000000000044770 0000000000000058 V vtable for __cxxabiv1::__class_type_info
+00000000000447c8 0000000000000018 V typeinfo for __gnu_cxx::__concurrence_lock_error
+00000000000447e0 0000000000000018 V typeinfo for __gnu_cxx::__concurrence_unlock_error
+00000000000447f8 0000000000000018 V typeinfo for __gnu_cxx::__concurrence_broadcast_error
+0000000000044810 0000000000000018 V typeinfo for __gnu_cxx::__concurrence_wait_error
+0000000000044828 0000000000000028 V vtable for __gnu_cxx::__concurrence_lock_error
+0000000000044850 0000000000000028 V vtable for __gnu_cxx::__concurrence_unlock_error
+0000000000044878 0000000000000028 V vtable for __gnu_cxx::__concurrence_broadcast_error
+00000000000448a0 0000000000000028 V vtable for __gnu_cxx::__concurrence_wait_error
+00000000000448c8 0000000000000018 V typeinfo for __cxxabiv1::__si_class_type_info
+00000000000448e0 0000000000000058 V vtable for __cxxabiv1::__si_class_type_info
+0000000000044938 0000000000000010 V typeinfo for std::type_info
+0000000000044948 0000000000000018 V typeinfo for std::bad_function_call
+0000000000044960 0000000000000028 V vtable for std::bad_function_call
+0000000000044988 0000000000000010 V typeinfo for std::_V2::error_category
+0000000000044998 0000000000000018 V typeinfo for std::system_error
+00000000000449b0 0000000000000018 d typeinfo for (anonymous namespace)::generic_error_category
+00000000000449c8 0000000000000050 d vtable for (anonymous namespace)::generic_error_category
+0000000000044a18 0000000000000028 V vtable for std::system_error
+0000000000044a40 0000000000000018 V typeinfo for std::bad_alloc
+0000000000044a58 0000000000000028 V vtable for std::bad_alloc
+0000000000044a80 0000000000000018 V typeinfo for std::bad_array_new_length
+0000000000044a98 0000000000000028 V vtable for std::bad_array_new_length
+0000000000044ac0 0000000000000010 V typeinfo for std::exception
+0000000000044ad0 0000000000000010 V typeinfo for __cxxabiv1::__forced_unwind
+0000000000044ae0 0000000000000010 V typeinfo for __cxxabiv1::__foreign_exception
+0000000000044af0 0000000000000018 V typeinfo for std::logic_error
+0000000000044b08 0000000000000018 V typeinfo for std::length_error
+0000000000044b20 0000000000000018 V typeinfo for std::out_of_range
+0000000000044b38 0000000000000018 V typeinfo for std::runtime_error
+0000000000044b50 0000000000000028 V vtable for std::logic_error
+0000000000044b78 0000000000000028 V vtable for std::length_error
+0000000000044ba0 0000000000000028 V vtable for std::out_of_range
+0000000000044bc8 0000000000000028 V vtable for std::runtime_error
+0000000000044bf0 a _DYNAMIC
+0000000000044d40 d __got_start__
+0000000000044d40 a _GLOBAL_OFFSET_TABLE_
+00000000000450f8 d __got_end__
+0000000000046000 d __data_start
+0000000000046000 0000000000000004 D __nx_nv_transfermem_size
+0000000000046004 0000000000000004 D __nx_fs_num_sessions
+0000000000046008 0000000000000004 D __nx_applet_type
+0000000000046010 0000000000000008 D tsl::cfg::launchCombo
+0000000000046018 0000000000000001 V tsl::Overlay::handleInput(unsigned long, unsigned long, bool, HidTouchState const&, HidAnalogStickState, HidAnalogStickState)::shouldShake
+000000000004601c 0000000000000004 V tsl::gfx::Renderer::s_opacity
+0000000000046020 0000000000000004 d g_viServiceType
+0000000000046024 0000000000000004 V __nx_nv_service_type
+0000000000046028 0000000000000004 d g_ctrl_fd
+000000000004602c 0000000000000004 d g_nvmap_fd
+0000000000046030 0000000000000008 V __nx_exception_stack_size
+0000000000046038 0000000000000008 V DW.ref.__gxx_personality_v0
+0000000000046040 0000000000000008 d (anonymous namespace)::generic_category_instance
+0000000000046048 0000000000000008 D __cxxabiv1::__unexpected_handler
+0000000000046050 0000000000000008 D __cxxabiv1::__terminate_handler
+0000000000046058 0000000000000008 D _impure_ptr
+0000000000046060 0000000000000240 D _impure_data
+00000000000462a0 0000000000000008 D __malloc_sbrk_base
+00000000000462a8 0000000000000008 D __malloc_trim_threshold
+00000000000462b0 0000000000000810 D __malloc_av_
+0000000000046ac0 0000000000000018 D __sglue
+0000000000046ad8 0000000000000008 D environ
+0000000000046ae0 0000000000000290 D __global_locale
+0000000000046d80 0000000000002000 d handles
+0000000000048d80 0000000000000010 d __stderr_handle
+0000000000048d90 0000000000000010 d __stdout_handle
+0000000000048da0 0000000000000010 d __stdin_handle
+0000000000048db0 0000000000000118 D devoptab_list
+0000000000048ec8 d __tdata_lma
+0000000000048ec8 d __tdata_lma_end
+0000000000048ee0 b __bss_start__
+0000000000048ee0 b completed.1
+0000000000048ee8 b object.0
+0000000000048f18 0000000000000004 B __nx_vi_stray_layer_flags
+0000000000048f1c 0000000000000002 B tsl::cfg::FramebufferHeight
+0000000000048f1e 0000000000000002 B tsl::cfg::FramebufferWidth
+0000000000048f20 0000000000000002 B tsl::cfg::LayerPosY
+0000000000048f22 0000000000000002 B tsl::cfg::LayerPosX
+0000000000048f24 0000000000000002 B tsl::cfg::LayerHeight
+0000000000048f26 0000000000000002 B tsl::cfg::LayerWidth
+0000000000048f28 0000000000000004 V tsl::Overlay::handleInput(unsigned long, unsigned long, bool, HidTouchState const&, HidAnalogStickState, HidAnalogStickState)::repeatTick
+0000000000048f2c 0000000000000004 V tsl::Overlay::handleInput(unsigned long, unsigned long, bool, HidTouchState const&, HidAnalogStickState, HidAnalogStickState)::touchEvent
+0000000000048f30 0000000000000001 V tsl::Overlay::handleInput(unsigned long, unsigned long, bool, HidTouchState const&, HidAnalogStickState, HidAnalogStickState)::oldTouchDetected
+0000000000048f38 0000000000000028 V tsl::Overlay::handleInput(unsigned long, unsigned long, bool, HidTouchState const&, HidAnalogStickState, HidAnalogStickState)::oldTouchPos
+0000000000048f60 0000000000000028 V tsl::Overlay::handleInput(unsigned long, unsigned long, bool, HidTouchState const&, HidAnalogStickState, HidAnalogStickState)::initialTouchPos
+0000000000048f88 0000000000000008 V tsl::Overlay::s_overlayInstance
+0000000000048f90 0000000000000004 V tsl::elm::StepTrackBar::handleInput(unsigned long, unsigned long, HidTouchState const&, HidAnalogStickState, HidAnalogStickState)::tick
+0000000000048f94 0000000000000004 V tsl::elm::TrackBar::drawHighlight(tsl::gfx::Renderer*)::counter
+0000000000048f98 0000000000000004 V tsl::elm::Element::drawHighlight(tsl::gfx::Renderer*)::counter
+0000000000048f9c 0000000000000004 V tsl::elm::Element::s_inputMode
+0000000000048fa0 0000000000000018 V tsl::gfx::Renderer::initFonts()::extFontData
+0000000000048fb8 0000000000000018 V tsl::gfx::Renderer::initFonts()::localFontData
+0000000000048fd0 0000000000000018 V tsl::gfx::Renderer::initFonts()::stdFontData
+0000000000048fe8 0000000000000008 V guard variable for tsl::gfx::Renderer::get()::renderer
+0000000000048ff0 0000000000000388 V tsl::gfx::Renderer::get()::renderer
+0000000000049378 0000000000000008 V guard variable for tsl::gfx::Renderer::drawString(char const*, bool, int, int, float, tsl::Color, long)::s_glyphCache
+0000000000049380 0000000000000038 V tsl::gfx::Renderer::drawString(char const*, bool, int, int, float, tsl::Color, long)::s_glyphCache
+00000000000493c0 0000000000000060 b g_tlsDestructors
+0000000000049420 0000000000000008 b g_tlsUsageMask
+0000000000049430 0000000000000038 b g_mainThread
+0000000000049468 0000000000000008 b g_threadList
+0000000000049470 0000000000000004 b g_threadMutex
+0000000000049474 0000000000000001 b g_IsLegacyKernel
+0000000000049478 0000000000000008 b g_Reservations
+0000000000049480 0000000000000010 b g_StackRegion
+0000000000049490 0000000000000010 b g_AslrRegion
+00000000000494a0 0000000000000010 b g_HeapRegion
+00000000000494b0 0000000000000010 b g_AliasRegion
+00000000000494c0 0000000000000004 b g_VirtmemMutex
+00000000000494c8 0000000000000008 b g_appletResourceUserId
+00000000000494d0 0000000000000010 b g_appletISelfController
+00000000000494e0 0000000000000008 b g_fsGuard
+00000000000494f0 0000000000000054 b g_fsSessionMgr
+0000000000049548 0000000000000010 b g_fsSrv
+0000000000049558 0000000000000008 b g_hidGuard
+0000000000049560 0000000000000008 b g_sevenSixAxisSensorBuffer
+0000000000049568 0000000000000020 b g_hidSharedmem
+0000000000049588 0000000000000010 b g_hidIActiveVibrationDeviceList
+0000000000049598 0000000000000010 b g_hidIAppletResource
+00000000000495a8 0000000000000010 b g_hidSrv
+00000000000495b8 0000000000000008 b g_hidsysGuard
+00000000000495c0 0000000000000008 b g_hidsysAppletResourceUserId
+00000000000495c8 0000000000000010 b g_hidsysSrv
+00000000000495d8 0000000000000008 b g_plGuard
+00000000000495e0 0000000000000020 b g_plSharedmem
+0000000000049600 0000000000000010 b g_plSrv
+0000000000049610 0000000000000004 b g_plServiceType
+0000000000049618 0000000000000008 b g_pmdmntGuard
+0000000000049620 0000000000000010 b g_pmdmntSrv
+0000000000049630 0000000000000008 b g_setsysGuard
+0000000000049638 0000000000000008 b g_setGuard
+0000000000049640 0000000000000004 b g_setLanguageCodesTotal
+0000000000049660 0000000000000200 b g_setLanguageCodes
+0000000000049860 0000000000000001 b g_setLanguageCodesInitialized
+0000000000049868 0000000000000010 b g_setsysSrv
+0000000000049878 0000000000000010 b g_setSrv
+0000000000049888 0000000000000008 b g_smGuard
+0000000000049890 0000000000000008 b g_smOverridesNum
+0000000000049898 0000000000000180 b g_smOverrides
+0000000000049a18 0000000000000010 b g_smSrv
+0000000000049a28 0000000000000008 b g_viGuard
+0000000000049a30 0000000000000010 b g_viIHOSBinderDriverIndirect
+0000000000049a40 0000000000000010 b g_viIManagerDisplayService
+0000000000049a50 0000000000000010 b g_viISystemDisplayService
+0000000000049a60 0000000000000010 b g_viIHOSBinderDriverRelay
+0000000000049a70 0000000000000010 b g_viIApplicationDisplayService
+0000000000049a80 0000000000000010 b g_viRootService
+0000000000049a90 0000000000000008 V __nx_vi_layer_id
+0000000000049a98 0000000000000008 b g_userIdStorage
+0000000000049aa0 0000000000000010 b g_randomSeed
+0000000000049ab0 0000000000000001 b g_hasRandomSeed
+0000000000049ab4 0000000000000004 b g_lastLoadResult
+0000000000049ab8 0000000000000008 b g_nextLoadArgv
+0000000000049ac0 0000000000000008 b g_nextLoadPath
+0000000000049ac8 0000000000000004 b g_processHandle
+0000000000049ad0 0000000000000018 b g_syscallHints
+0000000000049ae8 0000000000000008 b g_overrideArgv
+0000000000049af0 0000000000000008 b g_overrideHeapSize
+0000000000049af8 0000000000000008 b g_overrideHeapAddr
+0000000000049b00 0000000000000008 b g_loaderRetAddr
+0000000000049b08 0000000000000004 b g_mainThreadHandle
+0000000000049b10 0000000000000008 b g_loaderInfoSize
+0000000000049b18 0000000000000008 b g_loaderInfo
+0000000000049b20 0000000000000001 b g_isNso
+0000000000049b24 0000000000000004 b g_hosVersion
+0000000000049b28 B __stack_top
+0000000000049b30 0000000000000004 b g_randMutex
+0000000000049b34 0000000000000001 b g_randInit
+0000000000049b40 0000000000000040 b g_chacha
+0000000000049b80 0000000000000008 b g_nvGuard
+0000000000049b88 0000000000000028 b g_nvTransfermem
+0000000000049bb0 0000000000000010 b g_nvSrvClone
+0000000000049bc0 0000000000000010 b g_nvSrv
+0000000000049bd0 0000000000000008 b g_nvFenceGuard
+0000000000049bd8 0000000000000300 b g_NvEvents
+0000000000049ed8 0000000000000008 b g_NvEventUsedMask
+0000000000049ee0 0000000000000008 b g_nvMapGuard
+0000000000049ee8 0000000000000008 b g_argv_empty
+0000000000049ef0 0000000000000008 B __system_argv
+0000000000049ef8 0000000000000004 B __system_argc
+0000000000049f00 0000000000000340 B __nx_exceptiondump
+000000000004a240 0000000000000004 V __nx_exception_ignoredebug
+000000000004a250 0000000000000400 V __nx_exception_stack
+000000000004a650 0000000000000008 V __nx_heap_size
+000000000004a658 0000000000000008 b __bootticks
+000000000004a660 0000000000000008 b __boottime
+000000000004a668 0000000000000004 B __nxlink_host
+000000000004a670 0000000000000004 b (anonymous namespace)::get_static_cond()::once
+000000000004a680 0000000000000010 b (anonymous namespace)::fake_cond
+000000000004a690 0000000000000008 b (anonymous namespace)::static_cond
+000000000004a698 0000000000000004 b (anonymous namespace)::get_static_mutex()::once
+000000000004a6a0 000000000000000c b (anonymous namespace)::fake_mutex
+000000000004a6b0 0000000000000008 b (anonymous namespace)::static_mutex
+000000000004a6c0 0000000000000028 b (anonymous namespace)::emergency_pool
+000000000004a6e8 0000000000000004 b init
+000000000004a6ec 0000000000000001 B __eh_globals_init::_S_init
+000000000004a6f0 0000000000000010 b (anonymous namespace)::eh_globals
+000000000004a700 0000000000000008 b (anonymous namespace)::__new_handler
+000000000004a708 0000000000000020 V std::string::_Rep::_S_empty_rep_storage
+000000000004a728 0000000000000004 b once_regsizes.0
+000000000004a730 0000000000000062 b dwarf_reg_size_table
+000000000004a798 000000000000000c b object_mutex
+000000000004a7a8 0000000000000008 b seen_objects
+000000000004a7b0 0000000000000008 b unseen_objects
+000000000004a7b8 0000000000000050 B __malloc_current_mallinfo
+000000000004a808 0000000000000008 B __malloc_max_total_mem
+000000000004a810 0000000000000008 B __malloc_max_sbrked_mem
+000000000004a818 0000000000000008 B __malloc_top_pad
+000000000004a820 0000000000000008 b __sfp_recursive_mutex
+000000000004a828 0000000000000228 B __sf
+000000000004aa50 0000000000000008 B __stdio_exit_handler
+000000000004aa58 0000000000000008 b __malloc_recursive_mutex
+000000000004aa60 0000000000000008 b __env_recursive_mutex
+000000000004aa68 0000000000000008 b initial_env
+000000000004aa70 0000000000000318 B __atexit0
+000000000004ad88 0000000000000008 B __atexit
+000000000004ad90 0000000000000008 B __atexit_recursive_mutex
+000000000004ad98 0000000000000004 b __hndl_lock
+000000000004ada0 0000000000000008 B fake_heap_start
+000000000004ada8 0000000000000008 B fake_heap_end
+000000000004adb0 0000000000000004 b __pthread_once_cv
+000000000004adb4 0000000000000004 b __pthread_once_lock
+000000000004adb8 0000000000000008 b heap_start.0
+000000000004adc0 b __tls_start
+000000000004adc8 b __bss_end__
+000000000004adc8 b __end__
+000000000004adc8 b __tls_end
+000000000004b000 b __argdata__
